@@ -1,0 +1,202 @@
+/* ===========================
+   VARIABLES & RESET
+=========================== */
+:root {
+  --black:   #0a0a0a;
+  --white:   #f5f2ee;
+  --gold:    #b8972a;
+  --gold-light: #d4af5a;
+  --grey:    #888;
+  --card-bg: #ffffff;
+  --shadow:  0 8px 40px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   BODY
+=========================== */
+body {
+  background-color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--black);
+}
+
+/* ===========================
+   CONTAINER (centering)
+=========================== */
+.container {
+  width: 680px;
+  margin: 60px auto;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+.card-white {
+  background: var(--card-bg);
+  padding: 48px 52px;
+  margin-bottom: 16px;
+  border-radius: 2px;
+  box-shadow: var(--shadow);
+  border-top: 1px solid rgba(184, 151, 42, 0.2);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card-white:hover {
+  box-shadow: 0 12px 60px rgba(0, 0, 0, 0.13);
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   HERO CARD
+=========================== */
+.hero {
+  text-align: center;
+  padding: 60px 52px;
+}
+
+/* ===========================
+   PROFILE PICTURE
+=========================== */
+.img-circle {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  margin-bottom: 28px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  filter: grayscale(20%);
+}
+
+/* ===========================
+   TYPOGRAPHY
+=========================== */
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: 42px;
+  letter-spacing: 0.04em;
+  color: var(--black);
+  margin-bottom: 6px;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--black);
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(184, 151, 42, 0.3);
+}
+
+.tagline {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 200;
+  font-size: 11px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+p {
+  color: #444;
+  margin-bottom: 0;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+.btn-gold {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 12px 36px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--gold);
+  color: var(--white);
+}
+
+/* ===========================
+   LINKS
+=========================== */
+a {
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--gold-light);
+}
+
+/* ===========================
+   FOOTER / SOCIAL LIST
+=========================== */
+.footer {
+  text-align: center;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 8px;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 20px;
+}
+
+.list-inline a {
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--black);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.list-inline a:hover {
+  color: var(--gold);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 720px) {
+  .container {
+    width: 90%;
+    margin: 30px auto;
+  }
+  .card-white {
+    padding: 36px 28px;
+  }
+  h1 {
+    font-size: 32px;
+  }
+}
